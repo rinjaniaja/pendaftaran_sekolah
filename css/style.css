@@ -1,0 +1,159 @@
+/* Import font aesthetic */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Background utama */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffdce5, #e4d7ff, #ffe9d6);
+    margin: 0;
+    padding: 0;
+    color: #6b4b6b;
+}
+
+/* Container card */
+.container {
+    width: 500px;
+    margin: 60px auto;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(255, 182, 193, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    animation: fadeIn 0.8s ease;
+}
+
+/* Animasi muncul */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Judul */
+h2 {
+    text-align: center;
+    color: #ff8fab;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+/* Label */
+label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #b57aa1;
+}
+
+/* Input */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #f3c6d3;
+    background-color: #fff;
+    transition: all 0.3s ease;
+}
+
+/* Efek focus */
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #ffb3c6;
+    box-shadow: 0 0 8px rgba(255, 179, 198, 0.5);
+}
+
+/* Tombol utama */
+button {
+    background: linear-gradient(135deg, #ffb3c6, #cdb4db);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 15px;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover tombol */
+button:hover {
+    background: linear-gradient(135deg, #ff8fab, #b8c0ff);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 182, 193, 0.4);
+}
+
+/* Link */
+a {
+    color: #c77dff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    color: #ff8fab;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 15px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+/* Header table */
+th {
+    background: linear-gradient(135deg, #ffc8dd, #cdb4db);
+    color: white;
+    padding: 12px;
+}
+
+/* Isi table */
+td {
+    padding: 12px;
+}
+
+/* Baris genap */
+tr:nth-child(even) {
+    background-color: #fff0f6;
+}
+
+/* Hover row */
+tr:hover {
+    background-color: #ffe5ec;
+}
+
+/* Tombol kecil */
+.btn-kecil {
+    padding: 6px 12px;
+    background: #ffb3c6;
+    color: white;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+/* Heart icon animasi */
+.fa-heart {
+    color: #f48fb1;
+    margin: 0 6px;
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
